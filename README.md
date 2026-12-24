@@ -1,8 +1,8 @@
 # 🩺 Health Tracking Analysis Dashboard
 
-A Power BI dashboard tracking walking, yoga, blood pressure (BP) and sugar readings for 10 participants.
+A Power BI dashboard tracking walking, yoga, blood pressure (BP) and sugar readings for 10 particip
+<img width="898" height="489" alt="Health Tracking Dashboard" src="https://github.com/user-attachments/assets/ece5f9b5-79a6-4b11-9cab-2f5539845892" />
 
-![Dashboard](screenshots/dashboard.png)
 
 ## 📌 Objective
 To compare participants' BP and sugar readings before and after, alongside their walking and yoga minutes.
